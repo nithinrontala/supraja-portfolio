@@ -15,6 +15,7 @@ export interface ShowcaseItem {
   tags?: string[];
   footerText?: string;
   image?: string;
+  link?: string;
 }
 
 interface ShowcaseSectionProps {
