@@ -18,8 +18,9 @@
   user-select: none;
   -webkit-user-select: none;
   -moz-user-select: none;
-  --accentColor: #c084fc;
-  --backgroundColor: #100b1b;
+  --accentColor: #2dd4bf;
+  --backgroundColor: #0a0e17;
+  --accentSoft: rgba(45, 212, 191, 0.16);
   --vh: 100vh;
   --vh: 100svh;
 }
@@ -69,7 +70,7 @@ body {
   background-color: var(--backgroundColor);
   background-image:
     radial-gradient(1px 1px at 28px 36px, rgba(255, 255, 255, 0.55) 50%, transparent 100%),
-    radial-gradient(1px 1px at 118px 92px, rgba(216, 180, 254, 0.45) 50%, transparent 100%),
+    radial-gradient(1px 1px at 118px 92px, rgba(45, 212, 191, 0.45) 50%, transparent 100%),
     radial-gradient(1px 1px at 74px 154px, rgba(255, 255, 255, 0.35) 50%, transparent 100%);
   background-size: 190px 190px, 260px 260px, 320px 320px;
   background-attachment: fixed;

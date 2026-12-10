@@ -62,7 +62,7 @@ const Loading = ({ percent }: { percent: number }) => {
     <>
       <div className="loading-header">
         <a href="/#" className="loader-title" data-cursor="disable">
-          NR
+          SR
         </a>
         <div className={`loaderGame ${clicked && "loader-out"}`}>
           <div className="loaderGame-container">
@@ -78,8 +78,8 @@ const Loading = ({ percent }: { percent: number }) => {
       <div className="loading-screen">
         <div className="loading-marquee">
           <Marquee>
-            <span>Software Engineer</span> <span>Full-Stack Developer</span>
-            <span>AI / ML Engineer</span> <span>Backend Specialist</span>
+            <span>Data Engineer</span> <span>Cloud Data Platforms</span>
+            <span>Streaming Analytics</span> <span>ETL / ELT Pipelines</span>
           </Marquee>
         </div>
         <div
@@ -91,13 +91,13 @@ const Loading = ({ percent }: { percent: number }) => {
             <div className="loading-container">
               <div className="loading-content">
                 <div className="loading-content-in">
-                  Loading <span>{percent}%</span>
+                  Loading portfolio <span>{percent}%</span>
                 </div>
               </div>
               <div className="loading-box"></div>
             </div>
             <div className="loading-content2">
-              <span>Welcome</span>
+              <span>Welcome, Supraja</span>
             </div>
           </div>
         </div>

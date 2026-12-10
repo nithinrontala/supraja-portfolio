@@ -57,7 +57,7 @@
 }
 
 .projects-scroll-btn:hover {
-  background: rgba(192, 132, 252, 0.15);
+  background: rgba(45, 212, 191, 0.15);
   border-color: var(--accentColor);
   color: var(--accentColor);
 }
@@ -119,8 +119,8 @@
 }
 
 .project-card:hover {
-  border-color: rgba(192, 132, 252, 0.45);
-  background: rgba(192, 132, 252, 0.04);
+  border-color: rgba(45, 212, 191, 0.45);
+  background: rgba(45, 212, 191, 0.04);
   transform: translateY(-4px);
 }
 
@@ -162,7 +162,7 @@
 }
 
 .project-link-btn:hover {
-  background: rgba(192, 132, 252, 0.15);
+  background: rgba(45, 212, 191, 0.15);
   border-color: var(--accentColor);
   color: var(--accentColor);
 }

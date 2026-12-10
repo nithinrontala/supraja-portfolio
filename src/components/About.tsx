@@ -1,8 +1,7 @@
 import { useState } from "react";
 import "./styles/About.css";
 
-// Place your portrait image at public/images/profile.jpg to display it automatically.
-const PROFILE_IMAGE = "/images/profile.png";
+const PROFILE_IMAGE = "/images/supraja.png";
 
 const About = () => {
   const [imgFailed, setImgFailed] = useState(false);
