@@ -146,27 +146,6 @@
   opacity: 0.3;
 }
 
-.project-link-btn {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  width: 42px;
-  height: 42px;
-  border-radius: 50%;
-  background: rgba(255, 255, 255, 0.05);
-  border: 1px solid rgba(255, 255, 255, 0.15);
-  color: #eae5ec;
-  font-size: 20px;
-  flex-shrink: 0;
-  transition: all 0.25s ease;
-}
-
-.project-link-btn:hover {
-  background: rgba(45, 212, 191, 0.15);
-  border-color: var(--accentColor);
-  color: var(--accentColor);
-}
-
 .project-card-body h4 {
   font-size: 28px;
   font-weight: 500;
@@ -187,6 +166,31 @@
   line-height: 1.65;
   color: #cbd5e1;
   margin: 0;
+}
+
+.project-details {
+  margin-top: 16px;
+}
+
+.project-details > span {
+  color: var(--accentColor);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.8px;
+  text-transform: uppercase;
+}
+
+.project-details ul {
+  margin: 8px 0 0;
+  padding-left: 18px;
+  color: #cbd5e1;
+  font-size: 14px;
+  font-weight: 300;
+  line-height: 1.6;
+}
+
+.project-details li + li {
+  margin-top: 4px;
 }
 
 .project-card-footer {

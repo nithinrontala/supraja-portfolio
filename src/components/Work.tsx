@@ -13,9 +13,13 @@ const projects: ShowcaseItem[] = [
       "Feature Store",
     ],
     description:
-      "Constructed a real-time healthcare platform that processes 3M+ clinical events daily and supplies a feature store for scalable ML feature engineering workflows.",
+      "A real-time healthcare data pipeline and feature store designed to make clinical data useful for machine-learning workflows.",
+    details: [
+      "Built data processing workflows for 3M+ clinical events per day.",
+      "Used PySpark, AWS Glue, Kinesis, and Snowflake to process and prepare incoming data.",
+      "Supplied curated data to a feature store for scalable ML feature engineering.",
+    ],
     image: "/images/streaming.png",
-    link: "https://github.com/supraja-rontala",
   },
   {
     title: "Enterprise Data Lakehouse",
@@ -29,9 +33,13 @@ const projects: ShowcaseItem[] = [
       "Medallion Architecture",
     ],
     description:
-      "Organized a cloud-native Snowflake lakehouse into bronze, silver, and gold layers, enabling governed batch and streaming ETL across 20+ enterprise datasets.",
+      "A cloud-native Snowflake lakehouse that organizes enterprise data into governed layers for analytics and downstream use.",
+    details: [
+      "Structured data into bronze, silver, and gold layers.",
+      "Used AWS S3, Glue, and dbt to support lakehouse data workflows.",
+      "Enabled governed batch and streaming ETL across 20+ enterprise datasets.",
+    ],
     image: "/images/1.png",
-    link: "https://github.com/supraja-rontala",
   },
   {
     title: "Streaming Data Analytics",
@@ -39,18 +47,13 @@ const projects: ShowcaseItem[] = [
     footerLabel: "Technologies & Architecture",
     tags: ["Amazon Kinesis", "PySpark", "AWS Lambda", "Structured Streaming"],
     description:
-      "Launched low-latency event pipelines using Kinesis, PySpark Structured Streaming, and AWS Lambda, reducing operational analytics latency from 15 minutes to under 40 seconds.",
-    image: "/images/object-detection.png",
-  },
-  {
-    title: "AI-Driven Fraud Analytics",
-    subtitle: "Streaming & Analytical Data",
-    footerLabel: "Technologies & Architecture",
-    tags: ["Kinesis", "PySpark", "Snowflake", "REST APIs", "Data Quality"],
-    description:
-      "Built streaming datasets and KPI views for sub-minute fraud analytics, with automated quality checks and curated SQL/REST data delivery to data science stakeholders.",
-    image: "/images/age-gender.jpeg",
-    link: "https://github.com/supraja-rontala",
+      "A low-latency event pipeline that makes operational analytics available much sooner after events arrive.",
+    details: [
+      "Built streaming ingestion and processing with Amazon Kinesis and PySpark Structured Streaming.",
+      "Used AWS Lambda as part of the event-processing workflow.",
+      "Reduced operational analytics latency from 15 minutes to under 40 seconds.",
+    ],
+    image: "/images/streaming.png",
   },
 ];
 

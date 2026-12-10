@@ -1,16 +1,16 @@
 import { ReactNode, useRef } from "react";
-import { MdArrowBack, MdArrowForward, MdArrowOutward } from "react-icons/md";
+import { MdArrowBack, MdArrowForward } from "react-icons/md";
 import "./styles/Work.css";
 
 export interface ShowcaseItem {
   title: string;
   subtitle: string;
   description: string;
+  details?: string[];
   footerLabel: string;
   tags?: string[];
   footerText?: string;
   image?: string;
-  link?: string;
 }
 
 interface ShowcaseSectionProps {
@@ -80,24 +80,22 @@ const ShowcaseSection = ({
                 <div className="project-card-top">
                   <div className="project-card-header">
                     <span className="project-number">0{index + 1}</span>
-                    {item.link && (
-                      <a
-                        className="project-link-btn"
-                        href={item.link}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        aria-label={`View ${item.title}`}
-                        data-cursor="disable"
-                      >
-                        <MdArrowOutward />
-                      </a>
-                    )}
                   </div>
 
                   <div className="project-card-body">
                     <h4>{item.title}</h4>
                     <p className="project-category">{item.subtitle}</p>
                     <p className="project-desc">{item.description}</p>
+                    {item.details && item.details.length > 0 && (
+                      <div className="project-details">
+                        <span>Description</span>
+                        <ul>
+                          {item.details.map((detail) => (
+                            <li key={detail}>{detail}</li>
+                          ))}
+                        </ul>
+                      </div>
+                    )}
                   </div>
                 </div>
 
