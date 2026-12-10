@@ -7,6 +7,10 @@ export interface ShowcaseItem {
   subtitle: string;
   description: string;
   details?: string[];
+  problem?: string;
+  solution?: string;
+  highlights?: string[];
+  results?: string[];
   footerLabel: string;
   tags?: string[];
   footerText?: string;
@@ -92,6 +96,38 @@ const ShowcaseSection = ({
                         <ul>
                           {item.details.map((detail) => (
                             <li key={detail}>{detail}</li>
+                          ))}
+                        </ul>
+                      </div>
+                    )}
+                    {item.problem && (
+                      <div className="project-details">
+                        <span>The Problem</span>
+                        <p>{item.problem}</p>
+                      </div>
+                    )}
+                    {item.solution && (
+                      <div className="project-details">
+                        <span>The Solution</span>
+                        <p>{item.solution}</p>
+                      </div>
+                    )}
+                    {item.highlights && item.highlights.length > 0 && (
+                      <div className="project-details">
+                        <span>Key Highlights</span>
+                        <ul>
+                          {item.highlights.map((highlight) => (
+                            <li key={highlight}>{highlight}</li>
+                          ))}
+                        </ul>
+                      </div>
+                    )}
+                    {item.results && item.results.length > 0 && (
+                      <div className="project-details">
+                        <span>Results</span>
+                        <ul>
+                          {item.results.map((result) => (
+                            <li key={result}>{result}</li>
                           ))}
                         </ul>
                       </div>

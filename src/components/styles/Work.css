@@ -180,6 +180,14 @@
   text-transform: uppercase;
 }
 
+.project-details p {
+  margin: 8px 0 0;
+  color: #cbd5e1;
+  font-size: 14px;
+  font-weight: 300;
+  line-height: 1.6;
+}
+
 .project-details ul {
   margin: 8px 0 0;
   padding-left: 18px;
